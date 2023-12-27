@@ -1,5 +1,9 @@
-+ Add turn number to GameLogic class
- + 1.Turn MOVE x 1000 0
+- creatureToScanFromInitialScanList
+  - not saved scans
+  - not scans in drone scan
+  - only creatures on screen
+
+- when my scanlist is empty help the other drone
 
 Display list of creatures to hunt next
 
