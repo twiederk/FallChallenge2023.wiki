@@ -1,4 +1,6 @@
-- when my scanlist is empty help the other drone
+- in the first moves just go down
+  - maybe start scanning with type 3
+  - turn on light when we have visible creatures
 
 - use infos about foe (score, scans,???)
 
@@ -11,6 +13,8 @@
 
 - Choose creature to scan by position of drone and radar blip
   - if creature is already left it should hunt for creature near to it
+
+- when my scanlist is empty help the other drone [DONE]
 
 - creatureToScanFromInitialScanList [DONE]
   - not saved scans
