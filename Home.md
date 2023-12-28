@@ -1,47 +1,38 @@
-- creatureToScanFromInitialScanList
-  - not saved scans
-  - not scans in drone scan
-  - only creatures on screen
-
 - when my scanlist is empty help the other drone
-
-Display list of creatures to hunt next
-
-Choose creature to scan by position of drone and radar blip
-- if creature is already left it should hunt for creature near to it
 
 - use infos about foe (score, scans,???)
 
 - checkout lost games for more ideas
 
+- Think about number and position of monsters.
+  - Maybe go to surface earlier depending on the number of monsters
 
-Think about number and position of monsters.
-Maybe go to surface earlier depending on the number of monsters
+- write function to dump all information to the console
 
+- Choose creature to scan by position of drone and radar blip
+  - if creature is already left it should hunt for creature near to it
 
-
-
-write function to dump all information to the console
-
-
-+ Only turn light on when you are in habitat zone of creature
-
-
-+ drohne should surface if they have scanned all creatures of one kind
-  + id scans in drohnes (unsaved) and remaining creatures (on screen, but not scanned) fill all creaturs of one kind
-
-+ try to reduce SECURITY_DISTANCE to pass close to the monsters and be faster
+- creatureToScanFromInitialScanList [DONE]
+  - not saved scans
+  - not scans in drone scan
+  - only creatures on screen
 
 
+- Display list of creatures to hunt next [DONE]
+
+- Only turn light on when you are in habitat zone of creature [DONE]
+
+- drohne should surface if they have scanned all creatures of one kind [DONE, but useless]
+  - id scans in drohnes (unsaved) and remaining creatures (on screen, but not scanned) fill all creaturs of one kind
+
+- try to reduce SECURITY_DISTANCE to pass close to the monsters and be faster [DONE, 
 
 
-+ Determine all creatures in my drone scans
-  if all creatures of one type are in my drone scans
-    got to surface
-  else 	
-    Determine creature to hunt
-    if there is no next creature
-	  go to surface
+
+
++ Determine next creature to scan
+  if there is no next creature
+    go to surface
 + calculate next position
 + check if next position is safe
   if yes move
